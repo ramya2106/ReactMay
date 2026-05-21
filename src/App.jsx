@@ -1,7 +1,7 @@
-import Todo from './Todo'
+import ShoppingCart from './ShoppingCart'
 function App() {
   return (
-    <Todo/>
+    <ShoppingCart/>
   )
 }
 

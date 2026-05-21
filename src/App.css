@@ -1,4 +1,22 @@
-.header {
-  background: black;
-  color: white;
+.container {
+  width: 700px;
+  margin: auto;
+  text-align: center;
+}
+
+input {
+  width: 300px;
+  padding: 10px;
+  margin: 20px;
+}
+
+.card {
+  border: 1px solid gray;
+  padding: 10px;
+  margin: 10px;
+}
+
+button{
+  padding: 8px 12px;
+  cursor: pointer;
 }
