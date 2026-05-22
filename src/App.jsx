@@ -1,7 +1,7 @@
-import ShoppingCart from './ShoppingCart'
+import UserList from './UserList'
 function App() {
   return (
-    <ShoppingCart/>
+    <UserList/>
   )
 }
 
